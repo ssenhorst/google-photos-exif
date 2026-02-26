@@ -1,5 +1,8 @@
 export interface Directories {
   input: string;
-  output: string;
-  error: string;
+  output?: string;
+  inPlace: boolean;
+  dryRun: boolean;
+  resume: boolean;
+  error?: string;
 }
